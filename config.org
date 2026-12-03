@@ -382,7 +382,7 @@ Make C-x k kill this buffer instead of prompting for which buffer to
 kill.  If I want to kill a different buffer, I use C-x C-b instead.
 
 #+begin_src emacs-lisp
-(global-set-key (kbd "C-x k") 'kill-this-buffer)
+(global-set-key (kbd "C-x k") 'kill-current-buffer)
 #+end_src
 
 ** Uniquely indentify buffers
